@@ -1,0 +1,1038 @@
+
+> rest-express@1.0.0 dev:client
+> vite dev --port 5000
+
+[1G[0K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J
+  [32m[1mVITE[22m v7.3.1[39m  [2mready in [0m[1m1708[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5000[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.31.71.98:[1m5000[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/Wishes.tsx: SyntaxError: Expecting Unicode escape sequence \uXXXX. (70:26)
+    at constructor [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:365:19[90m)[39m
+    at TypeScriptParserMixin.raise [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6599:19[90m)[39m
+    at TypeScriptParserMixin.readWord1 [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6559:16[90m)[39m
+    at TypeScriptParserMixin.readWord [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6579:23[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6298:14[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4797:11[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9977:11[90m)[39m
+    at TypeScriptParserMixin.nextToken [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5782:10[90m)[39m
+    at TypeScriptParserMixin.next [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5692:10[90m)[39m
+    at TypeScriptParserMixin.eat [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5696:12[90m)[39m
+    at TypeScriptParserMixin.parseObjectProperty [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11939:14[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11968:100[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9734:18[90m)[39m
+    at TypeScriptParserMixin.parsePropertyDefinition [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11905:17[90m)[39m
+    at TypeScriptParserMixin.parseObjectLike [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11822:21[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11329:23[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4764:20[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9776:20[90m)[39m
+    at TypeScriptParserMixin.parseExpressionBase [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10774:23[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:39
+    at TypeScriptParserMixin.allowInAnd [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:12416:12[90m)[39m
+    at TypeScriptParserMixin.parseExpression [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseExpressionContainer [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4632:31[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttributeValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4604:21[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttribute [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4653:38[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4667:28[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10033:18[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4662:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4686:33[90m)[39m
+    at TypeScriptParserMixin.jsxParseElement [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4749:17[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4759:19[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:39
+    at TypeScriptParserMixin.tryParse [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6907:20[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:18[90m)[39m {
+  code: [32m'BABEL_PARSER_SYNTAX_ERROR'[39m,
+  reasonCode: [32m'MissingUnicodeEscape'[39m,
+  loc: Position { line: [33m70[39m, column: [33m26[39m, index: [33m2166[39m },
+  pos: [33m2166[39m,
+  syntaxPlugin: [90mundefined[39m
+}
+[2m3:58:14 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: /home/runner/workspace/client/src/pages/Wishes.tsx: Expecting Unicode escape sequence \uXXXX. (70:26)
+
+[0m [90m 68 |[39m       className[33m=[39m[32m"min-h-screen flex items-center justify-center p-4 relative overflow-hidden"[39m
+ [90m 69 |[39m       style[33m=[39m{{
+[31m[1m>[22m[39m[90m 70 |[39m         backgroundImage[33m:[39m [37m[41m[1m\[22m[49m[39m[32m`url(\${bgImage})\`,[39m
+ [90m    |[39m                           [31m[1m^[22m[39m
+ [90m 71 |[39m [32m        backgroundSize: 'cover',[39m
+ [90m 72 |[39m [32m        backgroundPosition: 'center'[39m
+ [90m 73 |[39m [32m      }}[39m[0m
+  Plugin: [35mvite:react-babel[39m
+  File: [36m/home/runner/workspace/client/src/pages/Wishes.tsx[39m:70:26
+[33m  68 |        className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden"
+  69 |        style={{
+  70 |          backgroundImage: \`url(\${bgImage})\`,
+     |                            ^
+  71 |          backgroundSize: 'cover',
+  72 |          backgroundPosition: 'center'[39m
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/Wishes.tsx: SyntaxError: Expecting Unicode escape sequence \uXXXX. (70:26)
+    at constructor [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:365:19[90m)[39m
+    at TypeScriptParserMixin.raise [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6599:19[90m)[39m
+    at TypeScriptParserMixin.readWord1 [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6559:16[90m)[39m
+    at TypeScriptParserMixin.readWord [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6579:23[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6298:14[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4797:11[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9977:11[90m)[39m
+    at TypeScriptParserMixin.nextToken [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5782:10[90m)[39m
+    at TypeScriptParserMixin.next [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5692:10[90m)[39m
+    at TypeScriptParserMixin.eat [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5696:12[90m)[39m
+    at TypeScriptParserMixin.parseObjectProperty [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11939:14[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11968:100[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9734:18[90m)[39m
+    at TypeScriptParserMixin.parsePropertyDefinition [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11905:17[90m)[39m
+    at TypeScriptParserMixin.parseObjectLike [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11822:21[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11329:23[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4764:20[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9776:20[90m)[39m
+    at TypeScriptParserMixin.parseExpressionBase [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10774:23[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:39
+    at TypeScriptParserMixin.allowInAnd [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:12416:12[90m)[39m
+    at TypeScriptParserMixin.parseExpression [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseExpressionContainer [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4632:31[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttributeValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4604:21[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttribute [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4653:38[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4667:28[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10033:18[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4662:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4686:33[90m)[39m
+    at TypeScriptParserMixin.jsxParseElement [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4749:17[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4759:19[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:39
+    at TypeScriptParserMixin.tryParse [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6907:20[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:18[90m)[39m {
+  code: [32m'BABEL_PARSER_SYNTAX_ERROR'[39m,
+  reasonCode: [32m'MissingUnicodeEscape'[39m,
+  loc: Position { line: [33m70[39m, column: [33m26[39m, index: [33m2166[39m },
+  pos: [33m2166[39m,
+  syntaxPlugin: [90mundefined[39m
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:58:16 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: /home/runner/workspace/client/src/pages/Wishes.tsx: Expecting Unicode escape sequence \uXXXX. (70:26)
+
+[0m [90m 68 |[31m       className[33m=[31m[32m"min-h-screen flex items-center justify-center p-4 relative overflow-hidden"[31m
+ [90m 69 |[31m       style[33m=[31m{{
+[31m[1m>[22m[31m[90m 70 |[31m         backgroundImage[33m:[31m [37m[41m[1m\[22m[49m[31m[32m`url(\${bgImage})\`,[31m
+ [90m    |[31m                           [31m[1m^[22m[31m
+ [90m 71 |[31m [32m        backgroundSize: 'cover',[31m
+ [90m 72 |[31m [32m        backgroundPosition: 'center'[31m
+ [90m 73 |[31m [32m      }}[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36m/home/runner/workspace/client/src/pages/Wishes.tsx[39m:70:26
+[33m  68 |        className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden"
+  69 |        style={{
+  70 |          backgroundImage: \`url(\${bgImage})\`,
+     |                            ^
+  71 |          backgroundSize: 'cover',
+  72 |          backgroundPosition: 'center'[39m
+      at constructor (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.readWord1 (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6559:16)
+      at TypeScriptParserMixin.readWord (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6579:23)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6298:14)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4797:11)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9977:11)
+      at TypeScriptParserMixin.nextToken (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5782:10)
+      at TypeScriptParserMixin.next (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5692:10)
+      at TypeScriptParserMixin.eat (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5696:12)
+      at TypeScriptParserMixin.parseObjectProperty (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11939:14)
+      at TypeScriptParserMixin.parseObjPropValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11968:100)
+      at TypeScriptParserMixin.parseObjPropValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9734:18)
+      at TypeScriptParserMixin.parsePropertyDefinition (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11905:17)
+      at TypeScriptParserMixin.parseObjectLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11822:21)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11329:23)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11071:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11056:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11036:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9827:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10889:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10871:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10821:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9776:20)
+      at TypeScriptParserMixin.parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10774:23)
+      at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10770:39
+      at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12416:12)
+      at TypeScriptParserMixin.parseExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10770:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4632:31)
+      at TypeScriptParserMixin.jsxParseAttributeValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4604:21)
+      at TypeScriptParserMixin.jsxParseAttribute (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4653:38)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4667:28)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10033:18)
+      at TypeScriptParserMixin.jsxParseOpeningElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4662:17)
+      at TypeScriptParserMixin.jsxParseElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4686:33)
+      at TypeScriptParserMixin.jsxParseElement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11071:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11056:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11036:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9827:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10889:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10871:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10821:21)
+      at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:9765:39
+      at TypeScriptParserMixin.tryParse (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9765:18)
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/Wishes.tsx: SyntaxError: Expecting Unicode escape sequence \uXXXX. (70:26)
+    at constructor [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:365:19[90m)[39m
+    at TypeScriptParserMixin.raise [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6599:19[90m)[39m
+    at TypeScriptParserMixin.readWord1 [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6559:16[90m)[39m
+    at TypeScriptParserMixin.readWord [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6579:23[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6298:14[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4797:11[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9977:11[90m)[39m
+    at TypeScriptParserMixin.nextToken [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5782:10[90m)[39m
+    at TypeScriptParserMixin.next [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5692:10[90m)[39m
+    at TypeScriptParserMixin.eat [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5696:12[90m)[39m
+    at TypeScriptParserMixin.parseObjectProperty [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11939:14[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11968:100[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9734:18[90m)[39m
+    at TypeScriptParserMixin.parsePropertyDefinition [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11905:17[90m)[39m
+    at TypeScriptParserMixin.parseObjectLike [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11822:21[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11329:23[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4764:20[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9776:20[90m)[39m
+    at TypeScriptParserMixin.parseExpressionBase [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10774:23[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:39
+    at TypeScriptParserMixin.allowInAnd [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:12416:12[90m)[39m
+    at TypeScriptParserMixin.parseExpression [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseExpressionContainer [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4632:31[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttributeValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4604:21[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttribute [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4653:38[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4667:28[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10033:18[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4662:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4686:33[90m)[39m
+    at TypeScriptParserMixin.jsxParseElement [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4749:17[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4759:19[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:39
+    at TypeScriptParserMixin.tryParse [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6907:20[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:18[90m)[39m {
+  code: [32m'BABEL_PARSER_SYNTAX_ERROR'[39m,
+  reasonCode: [32m'MissingUnicodeEscape'[39m,
+  loc: Position { line: [33m70[39m, column: [33m26[39m, index: [33m2166[39m },
+  pos: [33m2166[39m,
+  syntaxPlugin: [90mundefined[39m
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:58:36 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: /home/runner/workspace/client/src/pages/Wishes.tsx: Expecting Unicode escape sequence \uXXXX. (70:26)
+
+[0m [90m 68 |[31m       className[33m=[31m[32m"min-h-screen flex items-center justify-center p-4 relative overflow-hidden"[31m
+ [90m 69 |[31m       style[33m=[31m{{
+[31m[1m>[22m[31m[90m 70 |[31m         backgroundImage[33m:[31m [37m[41m[1m\[22m[49m[31m[32m`url(\${bgImage})\`,[31m
+ [90m    |[31m                           [31m[1m^[22m[31m
+ [90m 71 |[31m [32m        backgroundSize: 'cover',[31m
+ [90m 72 |[31m [32m        backgroundPosition: 'center'[31m
+ [90m 73 |[31m [32m      }}[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36m/home/runner/workspace/client/src/pages/Wishes.tsx[39m:70:26
+[33m  68 |        className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden"
+  69 |        style={{
+  70 |          backgroundImage: \`url(\${bgImage})\`,
+     |                            ^
+  71 |          backgroundSize: 'cover',
+  72 |          backgroundPosition: 'center'[39m
+      at constructor (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.readWord1 (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6559:16)
+      at TypeScriptParserMixin.readWord (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6579:23)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6298:14)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4797:11)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9977:11)
+      at TypeScriptParserMixin.nextToken (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5782:10)
+      at TypeScriptParserMixin.next (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5692:10)
+      at TypeScriptParserMixin.eat (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5696:12)
+      at TypeScriptParserMixin.parseObjectProperty (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11939:14)
+      at TypeScriptParserMixin.parseObjPropValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11968:100)
+      at TypeScriptParserMixin.parseObjPropValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9734:18)
+      at TypeScriptParserMixin.parsePropertyDefinition (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11905:17)
+      at TypeScriptParserMixin.parseObjectLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11822:21)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11329:23)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11071:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11056:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11036:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9827:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10889:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10871:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10821:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9776:20)
+      at TypeScriptParserMixin.parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10774:23)
+      at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10770:39
+      at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12416:12)
+      at TypeScriptParserMixin.parseExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10770:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4632:31)
+      at TypeScriptParserMixin.jsxParseAttributeValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4604:21)
+      at TypeScriptParserMixin.jsxParseAttribute (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4653:38)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4667:28)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10033:18)
+      at TypeScriptParserMixin.jsxParseOpeningElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4662:17)
+      at TypeScriptParserMixin.jsxParseElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4686:33)
+      at TypeScriptParserMixin.jsxParseElement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11071:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11056:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11036:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9827:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10889:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10871:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10821:21)
+      at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:9765:39
+      at TypeScriptParserMixin.tryParse (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9765:18) [33m(x2)[39m
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/Wishes.tsx: SyntaxError: Expecting Unicode escape sequence \uXXXX. (70:26)
+    at constructor [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:365:19[90m)[39m
+    at TypeScriptParserMixin.raise [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6599:19[90m)[39m
+    at TypeScriptParserMixin.readWord1 [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6559:16[90m)[39m
+    at TypeScriptParserMixin.readWord [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6579:23[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6298:14[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4797:11[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9977:11[90m)[39m
+    at TypeScriptParserMixin.nextToken [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5782:10[90m)[39m
+    at TypeScriptParserMixin.next [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5692:10[90m)[39m
+    at TypeScriptParserMixin.eat [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5696:12[90m)[39m
+    at TypeScriptParserMixin.parseObjectProperty [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11939:14[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11968:100[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9734:18[90m)[39m
+    at TypeScriptParserMixin.parsePropertyDefinition [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11905:17[90m)[39m
+    at TypeScriptParserMixin.parseObjectLike [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11822:21[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11329:23[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4764:20[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9776:20[90m)[39m
+    at TypeScriptParserMixin.parseExpressionBase [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10774:23[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:39
+    at TypeScriptParserMixin.allowInAnd [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:12416:12[90m)[39m
+    at TypeScriptParserMixin.parseExpression [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseExpressionContainer [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4632:31[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttributeValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4604:21[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttribute [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4653:38[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4667:28[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10033:18[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4662:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4686:33[90m)[39m
+    at TypeScriptParserMixin.jsxParseElement [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4749:17[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4759:19[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:39
+    at TypeScriptParserMixin.tryParse [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6907:20[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:18[90m)[39m {
+  code: [32m'BABEL_PARSER_SYNTAX_ERROR'[39m,
+  reasonCode: [32m'MissingUnicodeEscape'[39m,
+  loc: Position { line: [33m70[39m, column: [33m26[39m, index: [33m2166[39m },
+  pos: [33m2166[39m,
+  syntaxPlugin: [90mundefined[39m
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m3:59:49 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: /home/runner/workspace/client/src/pages/Wishes.tsx: Expecting Unicode escape sequence \uXXXX. (70:26)
+
+[0m [90m 68 |[31m       className[33m=[31m[32m"min-h-screen flex items-center justify-center p-4 relative overflow-hidden"[31m
+ [90m 69 |[31m       style[33m=[31m{{
+[31m[1m>[22m[31m[90m 70 |[31m         backgroundImage[33m:[31m [37m[41m[1m\[22m[49m[31m[32m`url(\${bgImage})\`,[31m
+ [90m    |[31m                           [31m[1m^[22m[31m
+ [90m 71 |[31m [32m        backgroundSize: 'cover',[31m
+ [90m 72 |[31m [32m        backgroundPosition: 'center'[31m
+ [90m 73 |[31m [32m      }}[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36m/home/runner/workspace/client/src/pages/Wishes.tsx[39m:70:26
+[33m  68 |        className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden"
+  69 |        style={{
+  70 |          backgroundImage: \`url(\${bgImage})\`,
+     |                            ^
+  71 |          backgroundSize: 'cover',
+  72 |          backgroundPosition: 'center'[39m
+      at constructor (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.readWord1 (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6559:16)
+      at TypeScriptParserMixin.readWord (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6579:23)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6298:14)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4797:11)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9977:11)
+      at TypeScriptParserMixin.nextToken (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5782:10)
+      at TypeScriptParserMixin.next (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5692:10)
+      at TypeScriptParserMixin.eat (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5696:12)
+      at TypeScriptParserMixin.parseObjectProperty (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11939:14)
+      at TypeScriptParserMixin.parseObjPropValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11968:100)
+      at TypeScriptParserMixin.parseObjPropValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9734:18)
+      at TypeScriptParserMixin.parsePropertyDefinition (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11905:17)
+      at TypeScriptParserMixin.parseObjectLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11822:21)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11329:23)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11071:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11056:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11036:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9827:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10889:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10871:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10821:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9776:20)
+      at TypeScriptParserMixin.parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10774:23)
+      at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10770:39
+      at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12416:12)
+      at TypeScriptParserMixin.parseExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10770:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4632:31)
+      at TypeScriptParserMixin.jsxParseAttributeValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4604:21)
+      at TypeScriptParserMixin.jsxParseAttribute (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4653:38)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4667:28)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10033:18)
+      at TypeScriptParserMixin.jsxParseOpeningElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4662:17)
+      at TypeScriptParserMixin.jsxParseElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4686:33)
+      at TypeScriptParserMixin.jsxParseElement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11071:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11056:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11036:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9827:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10889:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10871:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10821:21)
+      at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:9765:39
+      at TypeScriptParserMixin.tryParse (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9765:18) [33m(x3)[39m
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m4:01:37 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Welcome.tsx, /src/index.css[22m
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/Wishes.tsx: SyntaxError: Expecting Unicode escape sequence \uXXXX. (70:26)
+    at constructor [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:365:19[90m)[39m
+    at TypeScriptParserMixin.raise [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6599:19[90m)[39m
+    at TypeScriptParserMixin.readWord1 [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6559:16[90m)[39m
+    at TypeScriptParserMixin.readWord [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6579:23[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6298:14[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4797:11[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9977:11[90m)[39m
+    at TypeScriptParserMixin.nextToken [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5782:10[90m)[39m
+    at TypeScriptParserMixin.next [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5692:10[90m)[39m
+    at TypeScriptParserMixin.eat [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5696:12[90m)[39m
+    at TypeScriptParserMixin.parseObjectProperty [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11939:14[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11968:100[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9734:18[90m)[39m
+    at TypeScriptParserMixin.parsePropertyDefinition [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11905:17[90m)[39m
+    at TypeScriptParserMixin.parseObjectLike [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11822:21[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11329:23[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4764:20[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9776:20[90m)[39m
+    at TypeScriptParserMixin.parseExpressionBase [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10774:23[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:39
+    at TypeScriptParserMixin.allowInAnd [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:12416:12[90m)[39m
+    at TypeScriptParserMixin.parseExpression [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseExpressionContainer [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4632:31[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttributeValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4604:21[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttribute [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4653:38[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4667:28[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10033:18[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4662:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4686:33[90m)[39m
+    at TypeScriptParserMixin.jsxParseElement [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4749:17[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4759:19[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:39
+    at TypeScriptParserMixin.tryParse [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6907:20[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:18[90m)[39m {
+  code: [32m'BABEL_PARSER_SYNTAX_ERROR'[39m,
+  reasonCode: [32m'MissingUnicodeEscape'[39m,
+  loc: Position { line: [33m70[39m, column: [33m26[39m, index: [33m2166[39m },
+  pos: [33m2166[39m,
+  syntaxPlugin: [90mundefined[39m
+}
+[2m4:01:38 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: /home/runner/workspace/client/src/pages/Wishes.tsx: Expecting Unicode escape sequence \uXXXX. (70:26)
+
+[0m [90m 68 |[39m       className[33m=[39m[32m"min-h-screen flex items-center justify-center p-4 relative overflow-hidden"[39m
+ [90m 69 |[39m       style[33m=[39m{{
+[31m[1m>[22m[39m[90m 70 |[39m         backgroundImage[33m:[39m [37m[41m[1m\[22m[49m[39m[32m`url(\${bgImage})\`,[39m
+ [90m    |[39m                           [31m[1m^[22m[39m
+ [90m 71 |[39m [32m        backgroundSize: 'cover',[39m
+ [90m 72 |[39m [32m        backgroundPosition: 'center'[39m
+ [90m 73 |[39m [32m      }}[39m[0m
+  Plugin: [35mvite:react-babel[39m
+  File: [36m/home/runner/workspace/client/src/pages/Wishes.tsx[39m:70:26
+[33m  68 |        className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden"
+  69 |        style={{
+  70 |          backgroundImage: \`url(\${bgImage})\`,
+     |                            ^
+  71 |          backgroundSize: 'cover',
+  72 |          backgroundPosition: 'center'[39m
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/Wishes.tsx: SyntaxError: Expecting Unicode escape sequence \uXXXX. (70:26)
+    at constructor [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:365:19[90m)[39m
+    at TypeScriptParserMixin.raise [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6599:19[90m)[39m
+    at TypeScriptParserMixin.readWord1 [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6559:16[90m)[39m
+    at TypeScriptParserMixin.readWord [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6579:23[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6298:14[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4797:11[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9977:11[90m)[39m
+    at TypeScriptParserMixin.nextToken [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5782:10[90m)[39m
+    at TypeScriptParserMixin.next [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5692:10[90m)[39m
+    at TypeScriptParserMixin.eat [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5696:12[90m)[39m
+    at TypeScriptParserMixin.parseObjectProperty [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11939:14[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11968:100[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9734:18[90m)[39m
+    at TypeScriptParserMixin.parsePropertyDefinition [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11905:17[90m)[39m
+    at TypeScriptParserMixin.parseObjectLike [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11822:21[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11329:23[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4764:20[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9776:20[90m)[39m
+    at TypeScriptParserMixin.parseExpressionBase [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10774:23[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:39
+    at TypeScriptParserMixin.allowInAnd [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:12416:12[90m)[39m
+    at TypeScriptParserMixin.parseExpression [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseExpressionContainer [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4632:31[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttributeValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4604:21[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttribute [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4653:38[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4667:28[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10033:18[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4662:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4686:33[90m)[39m
+    at TypeScriptParserMixin.jsxParseElement [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4749:17[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4759:19[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:39
+    at TypeScriptParserMixin.tryParse [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6907:20[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:18[90m)[39m {
+  code: [32m'BABEL_PARSER_SYNTAX_ERROR'[39m,
+  reasonCode: [32m'MissingUnicodeEscape'[39m,
+  loc: Position { line: [33m70[39m, column: [33m26[39m, index: [33m2166[39m },
+  pos: [33m2166[39m,
+  syntaxPlugin: [90mundefined[39m
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m4:01:39 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: /home/runner/workspace/client/src/pages/Wishes.tsx: Expecting Unicode escape sequence \uXXXX. (70:26)
+
+[0m [90m 68 |[31m       className[33m=[31m[32m"min-h-screen flex items-center justify-center p-4 relative overflow-hidden"[31m
+ [90m 69 |[31m       style[33m=[31m{{
+[31m[1m>[22m[31m[90m 70 |[31m         backgroundImage[33m:[31m [37m[41m[1m\[22m[49m[31m[32m`url(\${bgImage})\`,[31m
+ [90m    |[31m                           [31m[1m^[22m[31m
+ [90m 71 |[31m [32m        backgroundSize: 'cover',[31m
+ [90m 72 |[31m [32m        backgroundPosition: 'center'[31m
+ [90m 73 |[31m [32m      }}[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36m/home/runner/workspace/client/src/pages/Wishes.tsx[39m:70:26
+[33m  68 |        className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden"
+  69 |        style={{
+  70 |          backgroundImage: \`url(\${bgImage})\`,
+     |                            ^
+  71 |          backgroundSize: 'cover',
+  72 |          backgroundPosition: 'center'[39m
+      at constructor (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.readWord1 (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6559:16)
+      at TypeScriptParserMixin.readWord (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6579:23)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6298:14)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4797:11)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9977:11)
+      at TypeScriptParserMixin.nextToken (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5782:10)
+      at TypeScriptParserMixin.next (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5692:10)
+      at TypeScriptParserMixin.eat (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5696:12)
+      at TypeScriptParserMixin.parseObjectProperty (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11939:14)
+      at TypeScriptParserMixin.parseObjPropValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11968:100)
+      at TypeScriptParserMixin.parseObjPropValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9734:18)
+      at TypeScriptParserMixin.parsePropertyDefinition (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11905:17)
+      at TypeScriptParserMixin.parseObjectLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11822:21)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11329:23)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11071:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11056:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11036:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9827:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10889:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10871:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10821:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9776:20)
+      at TypeScriptParserMixin.parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10774:23)
+      at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10770:39
+      at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12416:12)
+      at TypeScriptParserMixin.parseExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10770:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4632:31)
+      at TypeScriptParserMixin.jsxParseAttributeValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4604:21)
+      at TypeScriptParserMixin.jsxParseAttribute (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4653:38)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4667:28)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10033:18)
+      at TypeScriptParserMixin.jsxParseOpeningElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4662:17)
+      at TypeScriptParserMixin.jsxParseElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4686:33)
+      at TypeScriptParserMixin.jsxParseElement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11071:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11056:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11036:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9827:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10889:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10871:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10821:21)
+      at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:9765:39
+      at TypeScriptParserMixin.tryParse (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9765:18)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m4:01:43 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/Welcome.tsx, /src/index.css[22m
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/Wishes.tsx: SyntaxError: Expecting Unicode escape sequence \uXXXX. (70:26)
+    at constructor [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:365:19[90m)[39m
+    at TypeScriptParserMixin.raise [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6599:19[90m)[39m
+    at TypeScriptParserMixin.readWord1 [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6559:16[90m)[39m
+    at TypeScriptParserMixin.readWord [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6579:23[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6298:14[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4797:11[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9977:11[90m)[39m
+    at TypeScriptParserMixin.nextToken [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5782:10[90m)[39m
+    at TypeScriptParserMixin.next [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5692:10[90m)[39m
+    at TypeScriptParserMixin.eat [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5696:12[90m)[39m
+    at TypeScriptParserMixin.parseObjectProperty [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11939:14[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11968:100[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9734:18[90m)[39m
+    at TypeScriptParserMixin.parsePropertyDefinition [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11905:17[90m)[39m
+    at TypeScriptParserMixin.parseObjectLike [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11822:21[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11329:23[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4764:20[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9776:20[90m)[39m
+    at TypeScriptParserMixin.parseExpressionBase [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10774:23[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:39
+    at TypeScriptParserMixin.allowInAnd [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:12416:12[90m)[39m
+    at TypeScriptParserMixin.parseExpression [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseExpressionContainer [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4632:31[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttributeValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4604:21[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttribute [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4653:38[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4667:28[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10033:18[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4662:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4686:33[90m)[39m
+    at TypeScriptParserMixin.jsxParseElement [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4749:17[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4759:19[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:39
+    at TypeScriptParserMixin.tryParse [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6907:20[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:18[90m)[39m {
+  code: [32m'BABEL_PARSER_SYNTAX_ERROR'[39m,
+  reasonCode: [32m'MissingUnicodeEscape'[39m,
+  loc: Position { line: [33m70[39m, column: [33m26[39m, index: [33m2166[39m },
+  pos: [33m2166[39m,
+  syntaxPlugin: [90mundefined[39m
+}
+[2m4:01:44 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: /home/runner/workspace/client/src/pages/Wishes.tsx: Expecting Unicode escape sequence \uXXXX. (70:26)
+
+[0m [90m 68 |[39m       className[33m=[39m[32m"min-h-screen flex items-center justify-center p-4 relative overflow-hidden"[39m
+ [90m 69 |[39m       style[33m=[39m{{
+[31m[1m>[22m[39m[90m 70 |[39m         backgroundImage[33m:[39m [37m[41m[1m\[22m[49m[39m[32m`url(\${bgImage})\`,[39m
+ [90m    |[39m                           [31m[1m^[22m[39m
+ [90m 71 |[39m [32m        backgroundSize: 'cover',[39m
+ [90m 72 |[39m [32m        backgroundPosition: 'center'[39m
+ [90m 73 |[39m [32m      }}[39m[0m
+  Plugin: [35mvite:react-babel[39m
+  File: [36m/home/runner/workspace/client/src/pages/Wishes.tsx[39m:70:26
+[33m  68 |        className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden"
+  69 |        style={{
+  70 |          backgroundImage: \`url(\${bgImage})\`,
+     |                            ^
+  71 |          backgroundSize: 'cover',
+  72 |          backgroundPosition: 'center'[39m
+[replit-cartographer] Error processing /home/runner/workspace/client/src/pages/Wishes.tsx: SyntaxError: Expecting Unicode escape sequence \uXXXX. (70:26)
+    at constructor [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:365:19[90m)[39m
+    at TypeScriptParserMixin.raise [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6599:19[90m)[39m
+    at TypeScriptParserMixin.readWord1 [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6559:16[90m)[39m
+    at TypeScriptParserMixin.readWord [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6579:23[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6298:14[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4797:11[90m)[39m
+    at TypeScriptParserMixin.getTokenFromCode [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9977:11[90m)[39m
+    at TypeScriptParserMixin.nextToken [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5782:10[90m)[39m
+    at TypeScriptParserMixin.next [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5692:10[90m)[39m
+    at TypeScriptParserMixin.eat [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:5696:12[90m)[39m
+    at TypeScriptParserMixin.parseObjectProperty [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11939:14[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11968:100[90m)[39m
+    at TypeScriptParserMixin.parseObjPropValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9734:18[90m)[39m
+    at TypeScriptParserMixin.parsePropertyDefinition [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11905:17[90m)[39m
+    at TypeScriptParserMixin.parseObjectLike [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11822:21[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11329:23[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4764:20[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9776:20[90m)[39m
+    at TypeScriptParserMixin.parseExpressionBase [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10774:23[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:39
+    at TypeScriptParserMixin.allowInAnd [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:12416:12[90m)[39m
+    at TypeScriptParserMixin.parseExpression [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10770:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseExpressionContainer [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4632:31[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttributeValue [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4604:21[90m)[39m
+    at TypeScriptParserMixin.jsxParseAttribute [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4653:38[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4667:28[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAfterName [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10033:18[90m)[39m
+    at TypeScriptParserMixin.jsxParseOpeningElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4662:17[90m)[39m
+    at TypeScriptParserMixin.jsxParseElementAt [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4686:33[90m)[39m
+    at TypeScriptParserMixin.jsxParseElement [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4749:17[90m)[39m
+    at TypeScriptParserMixin.parseExprAtom [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:4759:19[90m)[39m
+    at TypeScriptParserMixin.parseExprSubscripts [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11071:23[90m)[39m
+    at TypeScriptParserMixin.parseUpdate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11056:21[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:11036:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnary [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9827:18[90m)[39m
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10889:61[90m)[39m
+    at TypeScriptParserMixin.parseExprOps [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10894:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeConditional [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10871:23[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:10821:21[90m)[39m
+    at [90m/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:39
+    at TypeScriptParserMixin.tryParse [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:6907:20[90m)[39m
+    at TypeScriptParserMixin.parseMaybeAssign [90m(/home/runner/workspace/[39mnode_modules/[4m@babel/parser[24m/lib/index.js:9765:18[90m)[39m {
+  code: [32m'BABEL_PARSER_SYNTAX_ERROR'[39m,
+  reasonCode: [32m'MissingUnicodeEscape'[39m,
+  loc: Position { line: [33m70[39m, column: [33m26[39m, index: [33m2166[39m },
+  pos: [33m2166[39m,
+  syntaxPlugin: [90mundefined[39m
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[1;1H[0J[2m4:01:45 PM[22m [31m[1m[vite][22m[39m [31mInternal server error: /home/runner/workspace/client/src/pages/Wishes.tsx: Expecting Unicode escape sequence \uXXXX. (70:26)
+
+[0m [90m 68 |[31m       className[33m=[31m[32m"min-h-screen flex items-center justify-center p-4 relative overflow-hidden"[31m
+ [90m 69 |[31m       style[33m=[31m{{
+[31m[1m>[22m[31m[90m 70 |[31m         backgroundImage[33m:[31m [37m[41m[1m\[22m[49m[31m[32m`url(\${bgImage})\`,[31m
+ [90m    |[31m                           [31m[1m^[22m[31m
+ [90m 71 |[31m [32m        backgroundSize: 'cover',[31m
+ [90m 72 |[31m [32m        backgroundPosition: 'center'[31m
+ [90m 73 |[31m [32m      }}[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36m/home/runner/workspace/client/src/pages/Wishes.tsx[39m:70:26
+[33m  68 |        className="min-h-screen flex items-center justify-center p-4 relative overflow-hidden"
+  69 |        style={{
+  70 |          backgroundImage: \`url(\${bgImage})\`,
+     |                            ^
+  71 |          backgroundSize: 'cover',
+  72 |          backgroundPosition: 'center'[39m
+      at constructor (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:365:19)
+      at TypeScriptParserMixin.raise (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6599:19)
+      at TypeScriptParserMixin.readWord1 (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6559:16)
+      at TypeScriptParserMixin.readWord (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6579:23)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6298:14)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4797:11)
+      at TypeScriptParserMixin.getTokenFromCode (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9977:11)
+      at TypeScriptParserMixin.nextToken (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5782:10)
+      at TypeScriptParserMixin.next (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5692:10)
+      at TypeScriptParserMixin.eat (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:5696:12)
+      at TypeScriptParserMixin.parseObjectProperty (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11939:14)
+      at TypeScriptParserMixin.parseObjPropValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11968:100)
+      at TypeScriptParserMixin.parseObjPropValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9734:18)
+      at TypeScriptParserMixin.parsePropertyDefinition (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11905:17)
+      at TypeScriptParserMixin.parseObjectLike (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11822:21)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11329:23)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4764:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11071:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11056:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11036:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9827:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10889:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10871:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10821:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9776:20)
+      at TypeScriptParserMixin.parseExpressionBase (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10774:23)
+      at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:10770:39
+      at TypeScriptParserMixin.allowInAnd (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:12416:12)
+      at TypeScriptParserMixin.parseExpression (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10770:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4632:31)
+      at TypeScriptParserMixin.jsxParseAttributeValue (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4604:21)
+      at TypeScriptParserMixin.jsxParseAttribute (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4653:38)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4667:28)
+      at TypeScriptParserMixin.jsxParseOpeningElementAfterName (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10033:18)
+      at TypeScriptParserMixin.jsxParseOpeningElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4662:17)
+      at TypeScriptParserMixin.jsxParseElementAt (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4686:33)
+      at TypeScriptParserMixin.jsxParseElement (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4749:17)
+      at TypeScriptParserMixin.parseExprAtom (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:4759:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11071:23)
+      at TypeScriptParserMixin.parseUpdate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11056:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:11036:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9827:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10889:61)
+      at TypeScriptParserMixin.parseExprOps (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10894:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10871:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:10821:21)
+      at /home/runner/workspace/node_modules/@babel/parser/lib/index.js:9765:39
+      at TypeScriptParserMixin.tryParse (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:6907:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/home/runner/workspace/node_modules/@babel/parser/lib/index.js:9765:18)
